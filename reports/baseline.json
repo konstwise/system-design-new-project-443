@@ -1,0 +1,162 @@
+{
+    "metrics": {
+        "http_req_waiting": {
+            "avg": 20.316610564075624,
+            "min": 1.404699,
+            "med": 2.3070375,
+            "max": 133.081525,
+            "p(90)": 107.8474651,
+            "p(95)": 114.39635949999999
+        },
+        "iterations": {
+            "count": 952,
+            "rate": 23.733743881390094
+        },
+        "http_req_sending": {
+            "avg": 0.040320680672268835,
+            "min": 0.015086,
+            "med": 0.0294115,
+            "max": 0.255316,
+            "p(90)": 0.07787659999999999,
+            "p(95)": 0.10364564999999996
+        },
+        "http_reqs": {
+            "count": 952,
+            "rate": 23.733743881390094
+        },
+        "vus": {
+            "value": 0,
+            "min": 0,
+            "max": 0
+        },
+        "http_req_duration": {
+            "med": 2.449693,
+            "max": 133.261345,
+            "p(90)": 107.9573979,
+            "p(95)": 114.54042059999999,
+            "avg": 20.46358937605044,
+            "min": 1.536301
+        },
+        "http_req_blocked": {
+            "p(90)": 0.03970009999999986,
+            "p(95)": 0.38362519999999994,
+            "avg": 0.051747408613445435,
+            "min": 0.003012,
+            "med": 0.010534,
+            "max": 4.680339
+        },
+        "checks": {
+            "passes": 952,
+            "fails": 0,
+            "value": 1
+        },
+        "dropped_iterations": {
+            "count": 0,
+            "rate": 0,
+            "thresholds": {
+                "count==0": false
+            }
+        },
+        "vus_max": {
+            "min": 65,
+            "max": 65,
+            "value": 65
+        },
+        "data_received": {
+            "rate": 26214.81761151188,
+            "count": 1051520
+        },
+        "data_sent": {
+            "count": 102752,
+            "rate": 2561.6487933829776
+        },
+        "http_req_duration{scenario:history}": {
+            "avg": 111.88826565562916,
+            "min": 96.62082,
+            "med": 110.772382,
+            "max": 133.261345,
+            "p(90)": 122.16297,
+            "p(95)": 126.649374,
+            "thresholds": {
+                "p(95)<50": true
+            }
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 952,
+            "thresholds": {
+                "rate<=0.001": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "p(95)": 0.2606969499999994,
+            "avg": 0.030540620798319335,
+            "min": 0,
+            "med": 0,
+            "max": 4.486213,
+            "p(90)": 0
+        },
+        "http_req_receiving": {
+            "avg": 0.10665813130252097,
+            "min": 0.054993,
+            "med": 0.0968175,
+            "max": 0.841389,
+            "p(90)": 0.1474793,
+            "p(95)": 0.1637695
+        },
+        "iteration_duration": {
+            "avg": 20.803794738445383,
+            "min": 1.753247,
+            "med": 2.7618985,
+            "max": 133.637675,
+            "p(90)": 108.2026465,
+            "p(95)": 114.87382274999999
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 20.46358937605044,
+            "min": 1.536301,
+            "med": 2.449693,
+            "max": 133.261345,
+            "p(90)": 107.9573979,
+            "p(95)": 114.54042059999999
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        }
+    },
+    "root_group": {
+        "groups": {},
+        "checks": {
+                "trip is read": {
+                    "name": "trip is read",
+                    "path": "::trip is read",
+                    "id": "3c78546a03bbe5d93a0fbadb0c66da8c",
+                    "passes": 651,
+                    "fails": 0
+                },
+                "trip is created": {
+                    "name": "trip is created",
+                    "path": "::trip is created",
+                    "id": "a3c85d90ff86f01a2dd9389d9acebf67",
+                    "passes": 150,
+                    "fails": 0
+                },
+                "history is read": {
+                    "name": "history is read",
+                    "path": "::history is read",
+                    "id": "afc0859d70127eafe67916743fe80f10",
+                    "passes": 151,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    }
+}
